@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Céu Estrelado - SVG com Python</title>
+    <style>
+        body { background: #000; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; font-family: 'Courier New', monospace; }
+        .container { background: #0a0f2a; padding: 20px; border-radius: 20px; box-shadow: 0 0 30px rgba(0,0,255,0.3); }
+        svg { border-radius: 12px; box-shadow: 0 0 20px rgba(255,255,200,0.2); }
+        button { margin-top: 20px; padding: 12px 24px; background: #ffdd99; border: none; border-radius: 30px; font-weight: bold; cursor: pointer; transition: 0.2s; }
+        button:hover { background: #ffcc88; transform: scale(1.02); }
+        .legenda { color: #ccc; margin-top: 20px; font-size: 14px; text-align: center; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div id="svg-container">
+            <object data="./noite_estrelada.svg" type="image/svg+xml" width="120" height="120"></object>
+            <!-- O SVG será carregado aqui -->
+        </div>
+        <button onclick="gerarNovoCeu()">✨ Nova Noite Estrelada ✨</button>
+        <div class="legenda">Clique para gerar um novo céu com estrelas em posições e cores aleatórias</div>
+    </div>
+
+    <script>
+        function gerarNovoCeu() {
+            // Chama um endpoint imaginário - aqui recarregamos a página ou usamos JS para gerar novo SVG?
+            // Vamos fazer uma requisição para o servidor? Melhor: temos um backend? Como é só exemplo, vamos gerar localmente 
+            // com dados pré-definidos. Mas para ser dinâmico, recarregaremos a página com um parâmetro aleatório.
+            // Versão simples: recarregar a mesma URL, mas o SVG é estático. 
+            // Neste exemplo prático, vamos usar um gerador via Data URL? Ou melhor: explicamos que com Python/Flask seria dinâmico.
+            alert("Para um céu totalmente novo, execute o script Python novamente! No próximo passo, faremos com Flask.");
+            location.reload();
+        }
+    </script>
+</body>
+</html>
